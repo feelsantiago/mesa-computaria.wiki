@@ -1,4 +1,3 @@
-# Getting Started
 This project require:
 - [Node](https://nodejs.org/en/) v14 or higher
 
