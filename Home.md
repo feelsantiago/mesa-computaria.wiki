@@ -18,7 +18,7 @@ $ npm run dev
 ```bash
 $ npm run lint
 ```
-# Tests
+## Tests
 ```bash
 $ npm run test
 -- coverage --
